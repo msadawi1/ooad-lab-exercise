@@ -7,7 +7,7 @@ A Java Swing application for managing Postgraduate Academic Research Seminars wi
 ## Getting Started
 
 ### Running the Application
-1. Navigate: `cd src`
+1. Ensure you are in the root directory
 1. Compile: `javac Main.java`
 2. Run: `java Main`
 
